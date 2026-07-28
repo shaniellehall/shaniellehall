@@ -24,7 +24,7 @@ Welcome to my GitHub! I’m passionate about building impactful software that bl
 ---
 
 ### 💻 Tech Stack
-**Languages:**  Python, JavaScript, HTML5, CSS3, SQL 
+**Languages:**  Python, JavaScript, HTML5, CSS3, SQL  
 **Frameworks & Libraries:** Flask, React, Pygame, MongoDB  
 **Data:** Pandas, NumPy, Matplotlib, SQL  
 **Developer Tools:** Git, GitHub, VS Code, Agile, Scrum, Microsoft Office, Google Suite 
